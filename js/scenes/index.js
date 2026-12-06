@@ -1,0 +1,19 @@
+// Story order. Each entry lazy-loads one scene module (default export = scene object).
+export const SCENES = [
+  ['hero', () => import('./hero.js')],
+  ['profile', () => import('./profile.js')],
+  ['stairs', () => import('./stairs.js')],
+  ['portal', () => import('./portal.js')],
+  ['curtain', () => import('./curtain.js')],
+  ['window', () => import('./window.js')],
+  ['dusk', () => import('./dusk.js')],
+  ['hall', () => import('./hall.js')],
+  ['pedestal', () => import('./pedestal.js')],
+  ['bottles', () => import('./bottles.js')],
+  ['pour', () => import('./pour.js')],
+  ['eyes', () => import('./eyes.js')],
+  ['vortex', () => import('./vortex.js')],
+  ['ruins', () => import('./ruins.js')],
+  ['temple', () => import('./temple.js')],
+  ['end', () => import('./end.js')],
+];
